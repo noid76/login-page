@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    
+}
+body{
+    background: linear-gradient(to left,blue, purple);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: white;
+}
+
+.login-form{
+    color: white;
+    background: rgba(255,255,255, 0.3);
+    width: 430px;
+    height: 290px;
+    border-radius: 20px;
+    box-shadow: 0 15px 16px rgb(59, 43, 43);
+    
+    
+}
+
+.login-email input{
+    width: 415px;
+    height: 39px;
+    border: none;
+    border-radius: 20px;
+    background: rgba(255,255,255, 0.3);
+    color: white;
+
+
+
+}
+input{
+    padding: 13px;
+}
+.login-password input{
+    width: 415px;
+    height: 39px;
+    border: none;
+    border-radius: 20px;
+    background: rgba(255,255,255, 0.3);
+    color: white;
+    
+
+
+
+}
+
+.login-password{
+    margin-left: 6px;
+}
+.login-email{
+    margin-left: 6px;
+}
+
+
+
+
+.welcome-section{
+    margin-left: 157px;
+    margin-bottom: 20px;
+}
+.button-section{
+    margin-left: 6px;
+}
+
+::placeholder{
+    color: white;
+    
+}
+
+
+.login-email input:hover{
+    transform: scale(1.02);
+    transition: 0.2s;
+}
+
+.login-password input:hover{
+    transform: scale(1.02);
+    transition: 0.2s;
+}
+
+
+
+
+
+.button-section button{
+    border: none;
+    width: 80px;
+    height: 30px;
+    border-radius: 15px;
+    cursor: pointer;
+    background: rgba(255,255,255, 0.3);
+    color: white;
+    margin-right: 190px;
+}
+
+.button-section button:hover{
+    transform: scale(1.04);
+    transition: 0.2s;
+}
+
+.button-section a{
+    text-decoration: none;
+    color: white;
+    
+
+}
+
